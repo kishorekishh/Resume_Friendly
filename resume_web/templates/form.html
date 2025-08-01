@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATS Resume Builder</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/static/resumeicon.png">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="/static/styles.css">
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>ATS Friendly Resume Builder</h1>
+    <form id="resume-form">
+        
+        <h3>Contact Information</h3>
+        <label>First Name:</label><input name="first_name" required>
+        <label>Last Name:</label><input name="last_name" required>
+        <label>Phone:</label><input name="phone" required>
+        <label>Email:</label><input name="email" required>
+        <label>Address:</label><textarea name="address"></textarea>
+
+        <h3>Connect</h3>
+        <label>LinkedIn:</label><input name="linkedin">
+        <label>GitHub:</label><input name="github">
+        <label>Portfolio:</label><input name="portfolio">
+
+        <h3>Professional Career Objective</h3>
+        <textarea name="objective"></textarea>
+
+        <h3>Work Experience / Internship</h3>
+        <label>Company:</label><input name="company">
+        <label>Time Period:</label><input name="time_period">
+        <label>Experience (Years):</label><input name="experience_years">
+        <label>Role:</label><input name="role">
+        <label>Field:</label><input name="field">
+        <label>Skills:</label><textarea name="work_skills"></textarea>
+        <label>Projects:</label><textarea name="work_projects"></textarea>
+
+        <h3>Technical Skills</h3>
+        <label>Programming Languages:</label><input name="prog_lang" value="Python">
+        <label>Data Analysis & Visualization:</label><input name="data_tools" value="Excel | Power BI">
+        <label>Database Management:</label><input name="db" value="MySQL | MS SQL Server">
+        <label>Version Control:</label><input name="vcs" value="Git & GitHub">
+
+        <h3>Academic Projects</h3>
+        <label>Project Name:</label><input name="proj_name">
+        <label>Software Used:</label><input name="proj_software">
+        <label>GitHub Link:</label><input name="proj_github">
+        <label>Description:</label><textarea name="proj_desc"></textarea>
+
+        <h3>Educational Qualifications</h3>
+        <label>Pass Out Year:</label><input name="pass_year">
+        <label>Degree/Class:</label><input name="degree">
+        <label>College/School:</label><input name="college">
+        <label>Board:</label><input name="board">
+        <label>% or CGPA:</label><input name="grade">
+
+        <h3>Certifications</h3>
+        <label>Certificate Name:</label><input name="cert_name">
+        <label>Time Period:</label><input name="cert_period">
+
+        <h3>Achievements</h3>
+        <textarea name="achievements"></textarea>
+
+        <h3>Personal Details</h3>
+        <label>Date of Birth:</label><input name="dob">
+        <label>Nationality:</label><input name="nationality">
+        <label>Gender:</label><input name="gender">
+        <label>Hobbies:</label><input name="hobbies">
+
+        <button type="button" id="preview-btn">Preview</button>
+        <button type="button" id="generate-btn">Generate PDF</button>
+    </form>
+
+    <div id="preview-container">
+        <h2>Resume Preview</h2>
+        <div id="preview-content"></div>
+    </div>
+</div>
+
+<script src="/static/server.js"></script>
+</body>
+</html>
